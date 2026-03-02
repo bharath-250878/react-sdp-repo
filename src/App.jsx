@@ -5,7 +5,7 @@ import MainNavBar from './pages/MainNavBar';
 import AdminNavBar from './admin/AdminNavBar';
 import ManagerNavBar from './manager/ManagerNavBar';
 import CustomerNavBar from './customer/CustomerNavBar';
-import CustomerLogout from './customer/CustomerNavBar'
+import CustomerLogout from './customer/CustomerNavBar';
 
 function App() {
   const [isAdmin, setIsAdmin] = useState(false);
