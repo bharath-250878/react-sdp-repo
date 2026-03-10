@@ -3,7 +3,6 @@ import { Link, Routes, Route, useNavigate } from 'react-router-dom';
 import './manager.css';
 import ManagerHome from './ManagerHome';
 import AddEvent from './AddEvent';
-imce
 import ViewEventsByManager from './ViewEventsByManager';
 import UpdateEvent from './UpdateEvent';
 import ViewBookings from './ViewBookings';
